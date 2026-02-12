@@ -4,8 +4,8 @@ import React, { useState, useEffect } from 'react';
 /**
  * Global default image path from asset folder
  */
-export const MIFFY_ART_URL = "../asset/miffy_intro.png"; 
-const FALLBACK_MIFFY = "../asset/miffy_stand.png";
+export const MIFFY_ART_URL = "/asset/miffy_intro.png"; 
+const FALLBACK_MIFFY = "/asset/miffy_stand.png";
 
 export const HeartIcon: React.FC<{ className?: string }> = ({ className }) => (
   <svg viewBox="0 0 24 24" className={className} fill="currentColor" xmlns="http://www.w3.org/2000/svg">

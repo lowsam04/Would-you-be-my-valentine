@@ -7,7 +7,7 @@ export const QUESTIONS: Question[] = [
     q: "请问这张照片是在哪个电影院拍的？",
     options: ["Mid Valley", "Sunway Velocity", "Pavilion"],
     correct: 0,
-    image: "asset/1.jpg"
+    image: "/asset/1.jpg"
   },
   {
     id: 2,
@@ -26,7 +26,7 @@ export const QUESTIONS: Question[] = [
     q: "这一天回去的时候你有没有哭包😭？",
     options: ["有", "没有"],
     correct: 0,
-    image: "asset/2.jpg"
+    image: "/asset/2.jpg"
   },
   {
     id: 5,
@@ -41,37 +41,37 @@ export const RESULTS: ResultThresholds[] = [
     score: 5,
     title: "100%满分宝贝!",
     description: "💖情人节快乐宝贝, 18号我来见你啦😘",
-    image: "asset/miffy_flower.png"
+    image: "/asset/miffy_flower.png"
   },
   {
     score: 4,
     title: "80分, 再尝试一次哦!",
     description: "18号要大大力打屁股了🥵",
-    image: "asset/miffy_angry.jpg"
+    image: "/asset/miffy_angry.jpg"
   },
   {
     score: 3,
     title: "60分, 够力咯!",
     description: "18号要大大力打屁股了🥵",
-    image: "asset/miffy_angry.jpg"
+    image: "/asset/miffy_angry.jpg"
   },
   {
     score: 2,
     title: "40分, 够力咯!",
     description: "18号要大大力打屁股了🥵",
-    image: "asset/miffy_angry.jpg"
+    image: "/asset/miffy_angry.jpg"
   },
   {
     score: 1,
     title: "20分, 你厉害!",
     description: "18号要大大力打屁股了🥵",
-    image: "asset/miffy_angry.jpg"
+    image: "/asset/miffy_angry.jpg"
   },
   {
     score: 0,
     title: "0分, 你完蛋了!",
     description: "我看你的屁屁是不想要了🤬",
-    image: "asset/miffy_cry.png"
+    image: "/asset/miffy_cry.png"
   }
 ];
 
