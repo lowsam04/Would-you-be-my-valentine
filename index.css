@@ -1,0 +1,14 @@
+
+
+@keyframes slideRight {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(100vw);
+  }
+}
+
+.animate-slide-right {
+  animation: slideRight 8s linear infinite;
+}
