@@ -3,10 +3,10 @@ import React, { useState } from 'react';
 import { Scene } from './types';
 import { QUESTIONS, RESULTS, THEME } from './constants';
 import { HeartIcon, FlowerIcon, MiffyImage } from './components/MiffyIcons';
-import miffyCycle from './asset/miffy_cycle.png';
-import miffyStand from './asset/miffy_stand.png';
-import miffyMotor from './asset/miffy_motor.png';
-import bgmMusic from './asset/mp3/bgm.mp3';
+import miffyCycle from '/miffy_cycle.png';
+import miffyStand from '/miffy_stand.png';
+import miffyMotor from '/miffy_motor.png';
+import bgmMusic from '/mp3/bgm.mp3';
 
 // Volume Icon Components
 const VolumeIcon: React.FC<{ className?: string, muted?: boolean }> = ({ className, muted }) => (
